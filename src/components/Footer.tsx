@@ -35,8 +35,14 @@ export const Footer: React.FC = () => {
           </button>
         </div>
 
-        <p className="font-mono text-[11px] text-[#888884]">
-          © {currentYear} {PERSONAL_PROFILE.name.toUpperCase()} · DIETER RAMS &amp; TE HARDWARE
+        <p className="font-mono text-[11px] text-[#888884] flex items-center gap-2">
+          <span className="inline-flex items-center gap-1" aria-hidden="true">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#DC2626]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#15803D]" />
+          </span>
+          <span>
+            © {currentYear} {PERSONAL_PROFILE.name.toUpperCase()} · HOLIDAY EDITION
+          </span>
         </p>
       </div>
     </footer>

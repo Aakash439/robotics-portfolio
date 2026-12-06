@@ -175,6 +175,76 @@ export const Navbar: React.FC = () => {
         </div>
       </div>
 
+      {/* Tactile Hardware Holiday LED String-Light Strip */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-0 right-0 top-full h-5 overflow-hidden select-none"
+      >
+        <svg
+          className="w-full h-5"
+          viewBox="0 0 1200 20"
+          preserveAspectRatio="none"
+          fill="none"
+        >
+          {/* Subtle graphite festoon wire */}
+          <path
+            d="M0 1 Q75 11 150 1 T300 1 T450 1 T600 1 T750 1 T900 1 T1050 1 T1200 1"
+            stroke="#52524E"
+            strokeOpacity="0.45"
+            strokeWidth="1.1"
+          />
+          {[
+            { cx: 45, cy: 5.5, color: '#E11D48', delay: '0s' },
+            { cx: 112, cy: 5.5, color: '#F59E0B', delay: '0.4s' },
+            { cx: 195, cy: 5.5, color: '#15803D', delay: '0.8s' },
+            { cx: 262, cy: 5.5, color: '#38BDF8', delay: '1.2s' },
+            { cx: 345, cy: 5.5, color: '#E11D48', delay: '1.6s' },
+            { cx: 412, cy: 5.5, color: '#F59E0B', delay: '0.2s' },
+            { cx: 495, cy: 5.5, color: '#15803D', delay: '0.6s' },
+            { cx: 562, cy: 5.5, color: '#FF5500', delay: '1.0s' },
+            { cx: 645, cy: 5.5, color: '#E11D48', delay: '1.4s' },
+            { cx: 712, cy: 5.5, color: '#38BDF8', delay: '1.8s' },
+            { cx: 795, cy: 5.5, color: '#15803D', delay: '0.3s' },
+            { cx: 862, cy: 5.5, color: '#F59E0B', delay: '0.7s' },
+            { cx: 945, cy: 5.5, color: '#E11D48', delay: '1.1s' },
+            { cx: 1012, cy: 5.5, color: '#FF5500', delay: '1.5s' },
+            { cx: 1095, cy: 5.5, color: '#15803D', delay: '1.9s' },
+            { cx: 1158, cy: 5.5, color: '#38BDF8', delay: '0.5s' },
+          ].map((bulb, i) => (
+            <g key={i}>
+              {/* Miniature dark LED socket */}
+              <rect
+                x={bulb.cx - 1.6}
+                y={bulb.cy - 2.2}
+                width="3.2"
+                height="2.4"
+                rx="0.6"
+                fill="#27272A"
+              />
+              {/* Soft outer LED halo */}
+              <circle
+                cx={bulb.cx}
+                cy={bulb.cy + 2.8}
+                r="5.2"
+                fill={bulb.color}
+                fillOpacity="0.22"
+                className="xmas-led-bulb"
+                style={{ animationDelay: bulb.delay }}
+              />
+              {/* Crisp SMD LED bulb core */}
+              <circle
+                cx={bulb.cx}
+                cy={bulb.cy + 2.8}
+                r="2.4"
+                fill={bulb.color}
+                className="xmas-led-bulb"
+                style={{ animationDelay: bulb.delay }}
+              />
+            </g>
+          ))}
+        </svg>
+      </div>
+
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <nav

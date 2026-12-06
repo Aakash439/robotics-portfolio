@@ -1212,15 +1212,17 @@ export const HeroSection: React.FC = () => {
         >
           {/* Left Column (7 cols): Editorial Typography Headline & Bio */}
           <div className="lg:col-span-7 xl:col-span-8 flex flex-col justify-center">
-            {/* Breadcrumb Eyebrow: Field Workbench · Pune, India */}
+            {/* Breadcrumb Eyebrow: Field Workbench · Pune, India · Holiday Ed. */}
             <div
               ref={eyebrowRef}
               className="inline-flex items-center gap-2 font-mono text-xs sm:text-sm text-[#4E6E58] mb-4 bg-[#DFDFDC]/70 px-3 py-1 rounded border border-[#D0D0CB] shadow-sm select-none self-start"
             >
-              <span className="h-1.5 w-1.5 rounded-full bg-[#FF5500] animate-pulse" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#15803D] animate-pulse" />
               <span className="font-semibold text-[#111111]">Field Workbench</span>
               <span className="text-[#888884]">·</span>
               <span className="text-[#555550]">Pune, India</span>
+              <span className="text-[#888884]">·</span>
+              <span className="text-[#B91C1C] font-semibold tracking-tight">DEC &apos;26 ❄</span>
             </div>
 
             <div className="flex flex-col select-none">
@@ -1234,10 +1236,53 @@ export const HeroSection: React.FC = () => {
                 <span
                   ref={badgeRef}
                   onClick={handleBadgeClick}
-                  className="bg-[#FF5500] text-black px-2 py-0.5 rounded-sm inline-block select-none cursor-pointer transform-gpu shadow-sm hover:shadow-md transition-shadow"
+                  className="relative bg-[#FF5500] text-black px-2 py-0.5 rounded-sm inline-block select-none cursor-pointer transform-gpu shadow-sm hover:shadow-md transition-shadow"
                   title="Aakash Sharma · Click for tactile pulse"
                 >
                   aakash.
+                  {/* Crisp Industrial Mini Santa Hat perched on the badge corner */}
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 44 34"
+                    className="pointer-events-none absolute -top-5 -right-4 w-9 h-7 sm:w-11 sm:h-9 rotate-12 drop-shadow-[0_2px_3px_rgba(0,0,0,0.18)]"
+                    fill="none"
+                  >
+                    {/* Hat cone */}
+                    <path
+                      d="M8 24 C10 10, 22 4, 34 11 C31 15, 29 19, 32 24 Z"
+                      fill="#DC2626"
+                      stroke="#991B1B"
+                      strokeWidth="1.2"
+                      strokeLinejoin="round"
+                    />
+                    {/* Folded tip */}
+                    <path
+                      d="M27 7 C33 6, 38 11, 38 17"
+                      stroke="#DC2626"
+                      strokeWidth="5"
+                      strokeLinecap="round"
+                    />
+                    {/* White fleece brim */}
+                    <rect
+                      x="4"
+                      y="22"
+                      width="30"
+                      height="6.5"
+                      rx="3.25"
+                      fill="#FFFFFF"
+                      stroke="#D5D5D0"
+                      strokeWidth="1.1"
+                    />
+                    {/* Pom-pom */}
+                    <circle
+                      cx="38.5"
+                      cy="17.5"
+                      r="4.2"
+                      fill="#FFFFFF"
+                      stroke="#D5D5D0"
+                      strokeWidth="1.1"
+                    />
+                  </svg>
                 </span>
                 <span className="sr-only"> Sharma - Robotics Engineer</span>
               </h1>

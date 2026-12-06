@@ -256,17 +256,36 @@ export const StickmanBuilder: React.FC = () => {
       ctx.fill();
       ctx.stroke();
 
-      // Robot Antenna with Blinking LED
-      ctx.beginPath();
-      ctx.moveTo(rx, ry - 60);
+      // Festive Mini Santa Hat on Robot Dome (wiggles with antenna motion)
       const antennaWiggle = Math.sin(now * 0.008) * 3;
-      ctx.lineTo(rx + antennaWiggle, ry - 74);
-      ctx.stroke();
-
-      ctx.fillStyle = s.phase === 'online' ? '#10B981' : Math.sin(now * 0.01) > 0 ? '#FF3B30' : '#888884';
+      ctx.save();
+      // Crimson hat cone
+      ctx.fillStyle = '#DC2626';
+      ctx.strokeStyle = '#991B1B';
+      ctx.lineWidth = 1.2;
       ctx.beginPath();
-      ctx.arc(rx + antennaWiggle, ry - 76, 3.5, 0, Math.PI * 2);
+      ctx.moveTo(rx - 13, ry - 56);
+      ctx.quadraticCurveTo(rx - 2, ry - 78, rx + 15 + antennaWiggle * 0.7, ry - 68);
+      ctx.lineTo(rx + 12, ry - 56);
+      ctx.closePath();
       ctx.fill();
+      ctx.stroke();
+      // White fleece brim
+      ctx.fillStyle = '#FFFFFF';
+      ctx.strokeStyle = '#C8C8C2';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.roundRect(rx - 15, ry - 58, 30, 5.5, 2.75);
+      ctx.fill();
+      ctx.stroke();
+      // Pom-pom tip
+      ctx.beginPath();
+      ctx.arc(rx + 16 + antennaWiggle * 0.8, ry - 67, 3.6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+      ctx.strokeStyle = '#111111';
+      ctx.lineWidth = 2;
 
       // Robot Visor & Eyes
       ctx.fillStyle = '#111111';
@@ -762,7 +781,7 @@ export const StickmanBuilder: React.FC = () => {
       ref={containerRef}
       onMouseEnter={() => (stateRef.current.isHovering = true)}
       onMouseLeave={() => (stateRef.current.isHovering = false)}
-      className="relative rounded-xl bg-[#F5F5F3] border border-[#D5D5D0] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_2px_4px_rgba(0,0,0,0.03),0_8px_20px_-8px_rgba(0,0,0,0.06)] p-3.5 select-none group transition-all"
+      className="xmas-frost-card relative rounded-xl bg-[#F5F5F3] border border-[#D5D5D0] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_2px_4px_rgba(0,0,0,0.03),0_8px_20px_-8px_rgba(0,0,0,0.06)] p-3.5 select-none group transition-all"
     >
       <CornerCrosshairs type="screw" />
 
