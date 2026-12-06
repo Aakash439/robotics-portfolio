@@ -231,3 +231,11 @@ html.schematic-xray-active img {
     0 2px 4px rgba(0, 0, 0, 0.03),
     0 12px 28px -12px rgba(0, 0, 0, 0.06) !important;
 }
+
+/* Hide native OS cursor on desktop when custom 3D cursor is active */
+@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
+  html.custom-cursor-active,
+  html.custom-cursor-active * {
+    cursor: none !important;
+  }
+}

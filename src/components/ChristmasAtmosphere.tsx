@@ -59,15 +59,15 @@ export const ChristmasAtmosphere: React.FC = () => {
     const flakeCount = isMobile ? 26 : 52;
 
     const createFlake = (randomY: boolean): Snowflake => {
-      const isCrystal = Math.random() < 0.22;
+      const isCrystal = Math.random() < 0.32;
       return {
         x: Math.random() * width,
         y: randomY ? Math.random() * height : -12,
-        radius: isCrystal ? 2.6 + Math.random() * 2.0 : 1.1 + Math.random() * 2.1,
-        speedY: 16 + Math.random() * 28,
+        radius: isCrystal ? 3.2 + Math.random() * 2.4 : 1.5 + Math.random() * 2.2,
+        speedY: 18 + Math.random() * 28,
         driftX: (Math.random() - 0.5) * 12,
         phase: Math.random() * Math.PI * 2,
-        opacity: isCrystal ? 0.35 + Math.random() * 0.25 : 0.4 + Math.random() * 0.35,
+        opacity: isCrystal ? 0.55 + Math.random() * 0.3 : 0.5 + Math.random() * 0.35,
         isCrystal,
         rotation: Math.random() * Math.PI,
         rotSpeed: (Math.random() - 0.5) * 0.6,
@@ -76,12 +76,12 @@ export const ChristmasAtmosphere: React.FC = () => {
 
     const flakes: Snowflake[] = Array.from({ length: flakeCount }, () => createFlake(true));
 
-    const drawCrystal = (x: number, y: number, r: number, rot: number, opacity: number) => {
+    const drawCrystal = (x: number, y: number, r: number, rot: number, color: string, lineWidth = 1.2) => {
       ctx.save();
       ctx.translate(x, y);
       ctx.rotate(rot);
-      ctx.strokeStyle = `rgba(255, 255, 255, ${opacity})`;
-      ctx.lineWidth = 1;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = lineWidth;
       ctx.lineCap = 'round';
       for (let i = 0; i < 3; i++) {
         ctx.beginPath();
@@ -118,19 +118,19 @@ export const ChristmasAtmosphere: React.FC = () => {
         if (f.x > width + 12) f.x = -10;
 
         if (f.isCrystal) {
-          // Subtle cool drop shadow so crisp white crystals show cleanly on #ECECEB stone gray
-          drawCrystal(f.x + 0.5, f.y + 0.5, f.radius, f.rotation, f.opacity * 0.22);
-          drawCrystal(f.x, f.y, f.radius, f.rotation, f.opacity);
+          // Crisp glacial blue crystal with subtle white specular highlight so it reads clearly on #ECECEB
+          drawCrystal(f.x, f.y, f.radius, f.rotation, `rgba(56, 128, 178, ${f.opacity * 0.85})`, 1.25);
+          drawCrystal(f.x - 0.4, f.y - 0.4, f.radius * 0.72, f.rotation, `rgba(255, 255, 255, ${f.opacity * 0.75})`, 0.8);
         } else {
-          // Soft shadow rim for legibility on light aluminum background
-          ctx.fillStyle = `rgba(148, 163, 184, ${f.opacity * 0.28})`;
+          // Frosted ice-blue outer rim + crisp snow-white core for clean contrast on light & dark plates
+          ctx.fillStyle = `rgba(96, 148, 188, ${f.opacity * 0.55})`;
           ctx.beginPath();
-          ctx.arc(f.x + 0.6, f.y + 0.8, f.radius, 0, Math.PI * 2);
+          ctx.arc(f.x, f.y, f.radius + 0.7, 0, Math.PI * 2);
           ctx.fill();
 
-          ctx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
+          ctx.fillStyle = `rgba(248, 252, 255, ${f.opacity * 0.95})`;
           ctx.beginPath();
-          ctx.arc(f.x, f.y, f.radius, 0, Math.PI * 2);
+          ctx.arc(f.x, f.y, f.radius * 0.65, 0, Math.PI * 2);
           ctx.fill();
         }
       }

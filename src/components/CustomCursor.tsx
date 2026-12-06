@@ -17,6 +17,8 @@ export const CustomCursor: React.FC = () => {
       return;
     }
 
+    document.documentElement.classList.add('custom-cursor-active');
+
     const wrapper = wrapperRef.current;
     const canvas = canvasRef.current;
     if (!wrapper || !canvas) return;
@@ -230,6 +232,7 @@ export const CustomCursor: React.FC = () => {
     animId = requestAnimationFrame(render);
 
     return () => {
+      document.documentElement.classList.remove('custom-cursor-active');
       cancelAnimationFrame(animId);
       window.removeEventListener('mousemove', onMouseMove);
       window.removeEventListener('mouseover', onMouseOver);

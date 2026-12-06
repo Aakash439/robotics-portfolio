@@ -331,7 +331,7 @@ const LineBotHardwareViewer: React.FC = () => {
 
               <div className="flex items-center justify-between text-xs font-mono text-zinc-400 pt-1">
                 <span>{current.caption}</span>
-                <span className="text-[#FF5500] font-semibold">JSPM Robotics Lab, Pune</span>
+                <span className="text-[#FF5500] font-semibold">Robotics Lab, Pune</span>
               </div>
             </div>
           </motion.div>

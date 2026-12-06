@@ -107,18 +107,18 @@ export interface CertificationItem {
 
 export const PERSONAL_PROFILE = {
   name: 'Aakash Sharma',
-  designation: 'Aspiring Robotics Engineer (Third Year) | Developer',
+  designation: 'Aspiring Robotics Engineer | Developer',
   
   /**
    * Your live website address (no trailing slash). Used for the sitemap, robots.txt
    * and social-share previews. Update this once you know your domain.
    */
   siteUrl: 'https://aakashrobotics.tech',
-  eyebrowLocation: 'Pune | Kalyan, India',
+  eyebrowLocation: 'Pune | Mumbai, India',
   heroHeadlineLine1: 'Building autonomous machines',
   heroHeadlineLine2: 'and real-time embedded control.',
   heroSubheadline:
-    'Third-year Robotics & AI engineering student at JSPM University Pune. Specialized in autonomous mobile robotics, closed-loop motor drives, and real-time control.',
+    'Robotics & AI engineering student. Specialized in autonomous mobile robotics, closed-loop motor drives, and real-time control.',
   stageTelemetryTag: '6-DoF Kinematics · Real-Time IK · Interactive Canvas',
   aboutEditorialImage: '/images/workshop-bench.jpg',
   contact: {
@@ -173,7 +173,7 @@ export const BOOT_SEQUENCE = {
 /* ------------------------------------------------------------------ */
 export const ABOUT_SECTION = {
   kicker: 'Engineer Profile & Credentials',
-  statusLine: 'SYS · Active & Building (Third Year)',
+  statusLine: 'SYS · Active & Building',
   pillars: [
     {
       tag: '01 · EMBEDDED',
@@ -194,27 +194,11 @@ export const ABOUT_SECTION = {
   education: [
     {
       degree: 'B.Tech in Robotics & AI',
-      institution: 'JSPM University Pune',
+      institution: 'Engineering Student',
       timeline: '08/2024 – Pursuing',
       location: 'Pune, India',
-      details: 'Third Year Undergraduate · Core focus on Autonomous Systems, AI, Kinematics & Embedded Control.',
-      statusBadge: 'THIRD YEAR · ACTIVE',
-    },
-    {
-      degree: 'Higher Secondary Certificate (HSC)',
-      institution: 'K.M. Agrawal Jr. College',
-      timeline: '07/2021 – 03/2023',
-      location: 'Kalyan, Maharashtra',
-      details: 'Higher Secondary Science & Mathematics curriculum.',
-      statusBadge: 'COMPLETED',
-    },
-    {
-      degree: 'Secondary School Certificate (SSC)',
-      institution: "St. Mary's High School",
-      timeline: 'Completed',
-      location: 'Maharashtra',
-      details: 'Foundational schooling and science education.',
-      statusBadge: 'COMPLETED',
+      details: 'Undergraduate Engineering Student · Core focus on Autonomous Systems, AI, Kinematics & Embedded Control.',
+      statusBadge: 'PURSUING · ACTIVE',
     },
   ] as EducationItem[],
   leadership: [
@@ -222,7 +206,7 @@ export const ABOUT_SECTION = {
       role: 'Track Titans — Lead Organizer',
       organization: 'Intercollege Line Following Robotic Competition',
       timeline: '23 March 2026',
-      location: 'JSPM University Pune',
+      location: 'Pune, India',
       description: 'Organised and directed "Track Titans", a premier intercollegiate autonomous line-following robotics competition under ROBOTzAI with multi-college engineering team participation and track benchmarking.',
       tag: '1ST EVENT',
     },
@@ -230,7 +214,7 @@ export const ABOUT_SECTION = {
       role: 'ROBOTzAI × Monster Energy BGMI Mobile Battle Game',
       organization: 'Official Partner: Monster Energy',
       timeline: '16 – 17 September 2026',
-      location: 'JSPM University Pune',
+      location: 'Pune, India',
       description: 'Directed high-engagement campus e-sports championship with Monster Energy as official partner. Managed tournament brackets, multi-team registrations, live staging, and sponsor activations.',
       tag: '2ND EVENT',
     },
@@ -238,14 +222,14 @@ export const ABOUT_SECTION = {
   experience: [
     {
       role: 'Student Intern (Machining & Fabrication)',
-      organization: 'JSPM University Pune',
+      organization: 'CNC & VMC Fabrication Workshop',
       timeline: '05/2025 – 07/2025',
       location: 'Pune, India',
       description: 'Hands-on practical workshop training on CNC (Computer Numerical Control) and VMC (Vertical Machining Centre) precision milling machining.',
       tag: 'CNC / VMC FABRICATION',
     },
   ] as ExperienceItem[],
-  imageAlt: 'Field Workbench at JSPM Lab, Pune with soldering iron, multimeter, and robotic chassis',
+  imageAlt: 'Field Workbench in Pune with soldering iron, multimeter, and robotic chassis',
   imageCaption: 'WORKBENCH',
 };
 

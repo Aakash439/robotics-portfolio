@@ -45,7 +45,7 @@ export const AboutSection: React.FC = () => {
                 <strong className="text-[#111111]">Role:</strong> {PERSONAL_PROFILE.designation}
               </p>
               <p>
-                <strong className="text-[#111111]">Education:</strong> Third Year B.Tech (Robotics &amp; AI)
+                <strong className="text-[#111111]">Education:</strong> B.Tech Engineering Student (Robotics &amp; AI)
               </p>
               <p>
                 <strong className="text-[#111111]">Location:</strong> {PERSONAL_PROFILE.eyebrowLocation}
@@ -91,7 +91,7 @@ export const AboutSection: React.FC = () => {
             <div className="relative h-72 rounded-xl overflow-hidden border border-[#D0D0CB] bg-[#DFDFDC] shadow-inner group">
               <img
                 src="/images/workshop-bench.jpg"
-                alt="Field Workbench at JSPM Lab, Pune with soldering iron, multimeter, and robotic chassis"
+                alt="Field Workbench in Pune with soldering iron, multimeter, and robotic chassis"
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500"
@@ -101,7 +101,7 @@ export const AboutSection: React.FC = () => {
               {/* Hardware Label Badge in corner of photo */}
               <div className="absolute top-3 left-3 flex items-center gap-1.5 bg-[#111111]/85 backdrop-blur-sm px-2.5 py-1 rounded text-[10px] font-mono text-white shadow-sm border border-white/10">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#FF5500]" />
-                <span>Field Workbench · JSPM Lab, Pune</span>
+                <span>Field Workbench · Robotics Lab, Pune</span>
               </div>
 
               <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between font-mono text-[10px] text-white">
@@ -137,7 +137,7 @@ export const AboutSection: React.FC = () => {
             <div className="flex items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-[#EAEAE7] border border-[#D0D0CB] font-mono text-xs font-bold text-[#111111]">
                 <GraduationCap className="w-3.5 h-3.5 text-[#FF5500]" />
-                <span>THIRD YEAR · B.TECH ROBOTICS &amp; AI</span>
+                <span>B.TECH ROBOTICS &amp; AI</span>
               </span>
             </div>
           </div>
